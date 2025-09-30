@@ -1,12 +1,16 @@
 # CUVIA Product Wiki
 
-CUVIA 제품/모듈 기획 및 운영을 위한 Wiki입니다.
+스마트시티 차세대 통합플랫폼 **CUVIA 1.0**  
+기획자 및 프로덕트 매니저 관점에서 정리된 위키입니다.  
 
 ## 목차
-- [Overview](Overview)
-- [Architecture](Architecture)
-- [Key Features](Key-Features)
-- [Integration](Integration)
-- [User Scenarios](User-Scenarios)
-- [FAQ](FAQ)
-- [Release Notes](Release-Notes)
+- [01. 개요](01_개요)
+- [02. 제품구성](02_제품구성)
+- [03. 아키텍처](03_아키텍처)
+- [04. 주요 기능](04_주요기능)
+- [05. 차별화 포인트](05_차별화포인트)
+- [06. 연동 구조](06_연동구조)
+- [07. 사용자 시나리오](07_사용자시나리오)
+- [08. 로드맵](08_로드맵)
+- [09. FAQ](09_FAQ)
+- [10. 릴리즈 노트](10_릴리즈노트)
