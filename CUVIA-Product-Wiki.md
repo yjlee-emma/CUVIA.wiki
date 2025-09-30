@@ -4,7 +4,7 @@ CUVIA 제품/모듈 기획 및 개발을 위한 표준 문서 내용을 정리�
 
 
 ## 목차
-- 개요
+- [개요](https://github.com/yjlee-emma/CUVIA.wiki.git)
 - 아키텍처
 - 기능 정의
 - 화면 정의
